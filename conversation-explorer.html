@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversation Explorer</title>
+    <link rel="stylesheet" href="conversation-explorer.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Conversation Explorer</h1>
+            <p>Paste HTML conversation nodes to explore and interact with chat dialogs</p>
+        </header>
+
+        <div class="input-section">
+            <h2>Input HTML</h2>
+            <textarea id="htmlInput" placeholder="Paste your conversation HTML here..."></textarea>
+            <div class="controls">
+                <button id="parseBtn" class="primary-btn">Parse & Display</button>
+                <button id="clearBtn" class="secondary-btn">Clear</button>
+                <button id="sampleBtn" class="secondary-btn">Load Sample</button>
+            </div>
+        </div>
+
+        <div class="output-section">
+            <h2>Rendered Conversation</h2>
+            <div id="conversationContainer" class="conversation-container">
+                <!-- Parsed conversation will appear here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="conversation-explorer.js"></script>
+</body>
+</html>
